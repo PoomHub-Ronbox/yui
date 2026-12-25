@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Gemini Tap Agent</string>
+    <string name="service_desc">อ่านหน้าจอและกด ปัด พิมพ์แทนคุณ โดยส่งข้อมูลหน้าจอไปยัง Gemini API</string>
+</resources>
